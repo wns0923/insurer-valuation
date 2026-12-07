@@ -1,0 +1,13 @@
+{
+  "_source": "Yahoo Finance key-statistics pages read via the user's browser on 2026-12-06/07; prices are closes of Dec 4 2026. 10-yr yield from FRED DGS10 (user screenshot), observation 2026-11-05.",
+  "pgr": {"price": 229.16, "beta": 0.21, "week52_low": 189.20, "week52_high": 241.02, "bvps_mrq": 59.56, "roe_ttm": 0.3324, "shares_m_yahoo": 577.7, "pe_ttm": 11.50},
+  "rf_10y": 0.0484,
+  "peers": [
+    {"t": "ALL", "name": "The Allstate Corporation", "price": 267.39, "bvps": 121.73, "roe": 0.3893, "beta": 0.11},
+    {"t": "TRV", "name": "The Travelers Companies", "price": 407.72, "bvps": 141.51, "roe": 0.2750, "beta": 0.39},
+    {"t": "CB", "name": "Chubb Limited", "price": 377.29, "bvps": 191.43, "roe": 0.1425, "beta": 0.28},
+    {"t": "WRB", "name": "W. R. Berkley Corporation", "price": 76.89, "bvps": 24.72, "roe": 0.1926, "beta": 0.20},
+    {"t": "HIG", "name": "The Hartford Insurance Group", "price": 134.47, "bvps": 69.09, "roe": 0.2325, "beta": 0.45},
+    {"t": "CINF", "name": "Cincinnati Financial Corporation", "price": 188.60, "bvps": 105.42, "roe": 0.1687, "beta": 0.46}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_source": "PGR FY2025 10-K, R37 (Loss and LAE Reserves tables), $ millions",
+  "rollforward": {
+    "2023": {"gross_begin": 30359, "recov_begin": 5559, "net_begin": 24800, "inc_current": 44561, "inc_prior": 1094, "total_incurred": 45655, "paid_current": 26875, "paid_prior": 13980, "total_paid": 40855, "net_end": 29600, "recov_end": 4789, "gross_end": 34389},
+    "2024": {"gross_begin": 34389, "recov_begin": 4789, "net_begin": 29600, "inc_current": 49476, "inc_prior": -416, "total_incurred": 49060, "paid_current": 28909, "paid_prior": 15181, "total_paid": 44090, "net_end": 34570, "recov_end": 4487, "gross_end": 39057},
+    "2025": {"gross_begin": 39057, "recov_begin": 4487, "net_begin": 34570, "inc_current": 55353, "inc_prior": -1394, "total_incurred": 53959, "paid_current": 31941, "paid_prior": 17085, "total_paid": 49026, "net_end": 39503, "recov_end": 3807, "gross_end": 43310}
+  },
+  "triangle_personal_lines_vehicles_direct_liability": {
+    "accident_years": [2021, 2022, 2023, 2024, 2025],
+    "incurred": {"2021": [6965, 7180, 7244, 7235, 7132], "2022": [7563, 7870, 7799, 7788], "2023": [9628, 9424, 9337], "2024": [11584, 11260], "2025": [14669]},
+    "paid": {"2021": [2915, 5461, 6488, 6899, 7047], "2022": [3132, 5983, 7023, 7432], "2023": [3926, 7160, 8420], "2024": [4496, 8491], "2025": [5862]},
+    "ibnr_plus_expected_dev_at_2025": {"2021": 0, "2022": 127, "2023": 184, "2024": 586, "2025": 2481},
+    "liability_net_of_reinsurance": 13016,
+    "pre2021_outstanding": 82
+  }
+}

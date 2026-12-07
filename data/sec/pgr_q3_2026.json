@@ -1,0 +1,9 @@
+{
+  "_source": "PGR Form 10-Q for quarter ended 2026-09-30 (accession 0000080661-26-000379), R2 income statement, R3 balance sheet; $ millions",
+  "balance_2026_09_30": {"investments": 99197, "total_assets": 127744, "unearned_prem": 27873, "loss_reserves": 46786, "div_payable": 58, "debt": 8389, "total_liab": 93259, "total_equity": 34485, "common_par": 579, "treasury_shares_m": 219, "issued_shares_m": 798, "shares_outstanding_m": 579, "reinsurance_recov": 3875, "premiums_recv": 17337},
+  "income_9m_2026": {"nep": 64410, "inv_income": 2931, "realized": 314, "fees": 913, "service_rev": 421, "total_rev": 68989, "lae": 43303, "pac": 4712, "other_uw": 9253, "policyholder_credit": 0, "inv_exp": 28, "service_exp": 437, "interest": 245, "pretax": 11011, "tax": 2340, "net_income": 8671, "eps_diluted": 14.83, "avg_shares_diluted": 584.6},
+  "income_9m_2025": {"nep": 60568, "inv_income": 2609, "realized": 470, "fees": 896, "service_rev": 382, "total_rev": 64925, "lae": 39854, "pac": 4522, "other_uw": 8423, "policyholder_credit": 950, "inv_exp": 26, "service_exp": 400, "interest": 209, "pretax": 10541, "tax": 2184, "net_income": 8357, "eps_diluted": 14.21},
+  "income_q3_2026": {"nep": 21869, "lae": 14904, "pac": 1607, "other_uw": 3196, "net_income": 2542, "eps_diluted": 4.37},
+  "equity_2025_09_30": 35445,
+  "dividends_payable_2025_12_31": 7972
+}

@@ -1,0 +1,24 @@
+{
+  "_source": "SEC EDGAR XBRL R pages (R3 income statement, R4 balance sheet) for Progressive Corp CIK 80661; $ millions except per share; FY2023-2025 income from 10-K filed 2026-03-02 (FY2025) and 2024-02-26 (FY2023 filing for 2021-2023)",
+  "income": {
+    "2021": {"nep": 44368.7, "inv_income": 860.9, "realized": 1509.2, "fees": 691.8, "service_rev": 271.4, "total_rev": 47702.0, "lae": 33627.6, "pac": 3712.8, "other_uw": 5654.7, "policyholder_credit": 0, "inv_exp": 25.5, "service_exp": 252.8, "interest": 218.6, "goodwill_imp": 0, "pretax": 4210.0, "tax": 859.1, "net_income": 3350.9, "eps_diluted": 5.66, "avg_shares_basic": 584.5, "avg_shares_diluted": 587.1, "pref_div": 26.9},
+    "2022": {"nep": 49241.2, "inv_income": 1260.3, "realized": -1912.2, "fees": 722.1, "service_rev": 299.3, "total_rev": 49610.7, "lae": 38122.7, "pac": 3917.0, "other_uw": 5859.6, "policyholder_credit": 0, "inv_exp": 24.3, "service_exp": 296.7, "interest": 243.5, "goodwill_imp": 224.8, "pretax": 922.1, "tax": 200.6, "net_income": 721.5, "eps_diluted": 1.18, "avg_shares_basic": 584.4, "avg_shares_diluted": 587.1, "pref_div": 26.9},
+    "2023": {"nep": 58664.4, "inv_income": 1891.8, "realized": 353.1, "fees": 889.1, "service_rev": 310.1, "total_rev": 62108.5, "lae": 45654.6, "pac": 4665.1, "other_uw": 6241.5, "policyholder_credit": 0, "inv_exp": 26.2, "service_exp": 349.0, "interest": 268.4, "goodwill_imp": 0, "pretax": 4903.7, "tax": 1001.3, "net_income": 3902.4, "eps_diluted": 6.58, "avg_shares_basic": 584.9, "avg_shares_diluted": 587.5, "pref_div": 37.6},
+    "2024": {"nep": 70799, "inv_income": 2832, "realized": 264, "fees": 1064, "service_rev": 413, "total_rev": 75372, "lae": 49060, "pac": 5383, "other_uw": 9462, "policyholder_credit": 0, "inv_exp": 29, "service_exp": 446, "interest": 279, "goodwill_imp": 0, "pretax": 10713, "tax": 2233, "net_income": 8480, "eps_diluted": 14.40, "avg_shares_basic": 585.5, "avg_shares_diluted": 587.7, "pref_div": 17},
+    "2025": {"nep": 81661, "inv_income": 3583, "realized": 727, "fees": 1196, "service_rev": 504, "total_rev": 87671, "lae": 53959, "pac": 6096, "other_uw": 11329, "policyholder_credit": 1224, "inv_exp": 34, "service_exp": 528, "interest": 278, "goodwill_imp": 0, "pretax": 14223, "tax": 2915, "net_income": 11308, "eps_diluted": 19.23, "avg_shares_basic": 586.3, "avg_shares_diluted": 588.1, "pref_div": 0}
+  },
+  "balance": {
+    "2021": {"investments": 51514.1, "total_assets": 71132.3, "unearned_prem": 15615.8, "loss_reserves": 26164.1, "debt": 4898.8, "total_liab": 52900.7, "preferred": 493.9, "total_equity": 18231.6, "div_payable": 0, "reinsurance_recov": 4980.5, "premiums_recv": 9399.5},
+    "2022": {"investments": 53548.3, "total_assets": 75465.0, "unearned_prem": 17293.6, "loss_reserves": 30359.3, "debt": 6388.3, "total_liab": 59574.0, "preferred": 493.9, "total_equity": 15891.0, "div_payable": 0, "reinsurance_recov": 5832.1, "premiums_recv": 10416.9},
+    "2023": {"investments": 65998.6, "total_assets": 88690.8, "unearned_prem": 20133.7, "loss_reserves": 34389.2, "debt": 6888.6, "total_liab": 68413.7, "preferred": 493.9, "total_equity": 20277.1, "div_payable": 0, "reinsurance_recov": 5093.9, "premiums_recv": 11958.2},
+    "2024": {"investments": 80250.0, "total_assets": 105745.0, "unearned_prem": 23858.0, "loss_reserves": 39057.0, "debt": 6893.0, "total_liab": 80154.0, "preferred": 0, "total_equity": 25591.0, "div_payable": 2695.0, "reinsurance_recov": 4765.0, "premiums_recv": 14369.0},
+    "2025": {"investments": 97373.0, "total_assets": 123039.0, "unearned_prem": 25219.0, "loss_reserves": 43310.0, "debt": 6897.0, "total_liab": 92716.0, "preferred": 0, "total_equity": 30323.0, "div_payable": 7972.0, "reinsurance_recov": 4083.0, "premiums_recv": 15362.0}
+  },
+  "common_shares_outstanding_m": {"2021": 584.4, "2022": 584.9, "2023": 585.3, "2024": 586.0, "2025": 586.0},
+  "_notes": [
+    "Common shares line on the balance sheet is par value $1.00, so it equals shares outstanding in millions (issued 797.6 less treasury).",
+    "2021 and 2022 equity include $493.9M of Series B preferred; common book value = total equity less preferred. Preferred redeemed Feb 2024.",
+    "2025 balance sheet carries $7,972M dividends payable (2024: $2,695M).",
+    "2025 income statement adds a new 'Policyholder credit expense' of $1,224M."
+  ]
+}
